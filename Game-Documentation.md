@@ -98,10 +98,6 @@ var cashOut = function() {
 
 ```
 
-### Custom Actions
-
-[Screenshots/code of custom actions in FlutterFlow]
-
 ### Plinko
 ### Frontend Implementation
 
